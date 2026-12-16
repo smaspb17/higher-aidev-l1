@@ -1,0 +1,49 @@
+{
+  "question": "У многих клиентов час падает экспорт отчётов. Что проверить?",
+  "answer": "\n\nСейчас наблюдается инцидент с компонентом **export**. Экспорт отчётов временно недоступен.\n\nМы уже в курсе проблемы и работаем над её устранением. Пожалуйста, попробуйте повторить запрос позже.",
+  "trace": [
+    {
+      "event": "action",
+      "tool": "check_service_status",
+      "args": {
+        "component": "export"
+      },
+      "id": "call-dc919f9e-e4d6-4a4d-aa58-fa8ad156667b"
+    },
+    {
+      "event": "action",
+      "tool": "search_tickets",
+      "args": {
+        "query": "падение экспорта отчётов",
+        "status": "open"
+      },
+      "id": "call-a2942faf-1044-4901-8ac7-68f65e59bac3"
+    },
+    {
+      "event": "observation",
+      "tool": "check_service_status",
+      "content": "{\"component\": \"export\", \"status\": \"down\", \"detail\": \"Экспорт недоступен: инцидент.\"}"
+    },
+    {
+      "event": "observation",
+      "tool": "search_tickets",
+      "content": "{\"query\": \"падение экспорта отчётов\", \"status\": \"open\", \"results\": []}"
+    }
+  ],
+  "budget_report": {
+    "per_component_tokens": {
+      "system_instructions": 19,
+      "tool_results": 8,
+      "memory_retrieval": 31,
+      "conversation_history": 16
+    },
+    "total_input_tokens": 74,
+    "heaviest_component": "memory_retrieval",
+    "order": [
+      "system_instructions",
+      "tool_results",
+      "memory_retrieval",
+      "conversation_history"
+    ]
+  }
+}

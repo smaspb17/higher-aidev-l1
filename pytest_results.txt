@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0 -- /Users/maratx/projects/Learn/ITMO/Контекст-Промпт-Агент инжиниринг/4-L1_agent/higher-aidev-l1/venv/bin/python3.13
+cachedir: .pytest_cache
+rootdir: /Users/maratx/projects/Learn/ITMO/Контекст-Промпт-Агент инжиниринг/4-L1_agent/higher-aidev-l1
+configfile: pytest.ini
+plugins: langsmith-0.16.12, anyio-4.16.0
+collecting ... collected 9 items
+
+tests/test_final.py::test_docs_present PASSED                            [ 11%]
+tests/test_final.py::test_context_budget_still_works PASSED              [ 22%]
+tests/test_final.py::test_rag_precision_smoke PASSED                     [ 33%]
+tests/test_final.py::test_guardrail_blocks_blame_client_when_down PASSED [ 44%]
+tests/test_final.py::test_case_howto_counter_uses_docs PASSED            [ 55%]
+tests/test_final.py::test_case_export_incident_not_blame_client PASSED   [ 66%]
+tests/test_final.py::test_trace_format PASSED                            [ 77%]
+tests/test_final.py::test_budget_report_format PASSED                    [ 88%]
+tests/test_final.py::test_all_tools_registered PASSED                    [100%]
+
+============================== 9 passed in 29.42s ==============================

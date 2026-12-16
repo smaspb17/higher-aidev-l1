@@ -1,0 +1,36 @@
+{
+  "question": "Куда поставить код счётчика Яндекс Метрики?",
+  "answer": "\n\nКод счетчика Яндекс Метрики нужно вставить в исходный код всех страниц вашего сайта. Рекомендуется размещать его как можно ближе к началу страницы, обычно в секции `<head>`.\n\nЕсли вы используете конструктор сайтов или CMS (например, WordPress, Tilda), код обычно можно добавить в настройках сайта или через специальные плагины/модули, не редактируя HTML напрямую.",
+  "trace": [
+    {
+      "event": "action",
+      "tool": "search_docs",
+      "args": {
+        "query": "куда поставить код счётчика Яндекс Метрики",
+        "top_k": 3
+      },
+      "id": "call-d9b87293-e60d-442e-abb2-8b342e26dad6"
+    },
+    {
+      "event": "observation",
+      "tool": "search_docs",
+      "content": "{\"results\": [{\"path\": \"ru/code/separate-code-file.md\", \"title\": \"Код счетчика в отдельном файле\", \"excerpt\": \"> Источник: https://yandex.ru/support/metrica/ru/code/separate-code-file\\n# Код счетчика в отдельном файле\\n\\nВнимание\\n\\nКод счетчика, размещенный в файле на вашем сервере может устареть при обновлении кода на стороне Яндекс Метрики. Поэтому рекомендуем устанавливать код счетчика на сайт [стандартным образом](ru/quick-start).\\n\\nЧтобы подключить код счетчика на сайт в отдельном файле, выполните действия:\\n\\n1. Добавьте строку в HTML-код всех страниц сайта: <script type=\\\"text/javascript\\\" src=\\\"/metrika.js\"}, {\"path\": \"ru/general/tag-info.md\", \"title\": \"Переход на новую версию кода счетчика Метрики\", \"excerpt\": \"> Источник: https://yandex.ru/support/metrica/ru/general/tag-info\\n# Переход на новую версию кода счетчика Метрики\\n\\nВ Метрике доступно несколько версий кода счетчика — они различаются сборками библиотек, с которыми работают: `tag.js` и `watch.js`. Код счетчика с `tag"
+    }
+  ],
+  "budget_report": {
+    "per_component_tokens": {
+      "system_instructions": 19,
+      "tool_results": 8,
+      "memory_retrieval": 31,
+      "conversation_history": 14
+    },
+    "total_input_tokens": 72,
+    "heaviest_component": "memory_retrieval",
+    "order": [
+      "system_instructions",
+      "tool_results",
+      "memory_retrieval",
+      "conversation_history"
+    ]
+  }
+}
