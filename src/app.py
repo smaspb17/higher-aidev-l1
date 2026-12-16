@@ -6,6 +6,13 @@ from __future__ import annotations
 
 import json
 import re
+import sys
+from pathlib import Path
+
+# `python src/app.py` кладет в path папку src/, а импорты ждут корень репо.
+_ROOT = Path(__file__).resolve().parents[1]
+if str(_ROOT) not in sys.path:
+    sys.path.insert(0, str(_ROOT))
 
 from src.context_pipeline import ContextBudget, build_context, inspect_context
 from src.metrika_agent import run_agent
